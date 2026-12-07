@@ -1,6 +1,6 @@
 import express from "express";
 
-import authMiddleware from "../middleware/authmiddleware.js";
+import authMiddleware from "../middleware/authMiddleware.js";
 import authorizeRoles from "../middleware/roleMiddleware.js";
 
 const router = express.Router();
