@@ -34,7 +34,7 @@ jobs:
         run: npm ci
         working-directory: ./backend
 
-      - name: Create test environment variables
+      - name: Create test environment file
         run: touch .env.test
         working-directory: ./backend
 
@@ -42,5 +42,5 @@ jobs:
         run: npm run test:integration
         working-directory: ./backend
         env:
-          MONGODB_URI: ${{ secrets.MONGODB_URI }}
+          MONGODB_TEST_URI: ${{ secrets.MONGODB_TEST_URI }}
           JWT_SECRET: ${{ secrets.JWT_SECRET }}
