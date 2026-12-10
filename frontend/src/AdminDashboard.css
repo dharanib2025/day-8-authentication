@@ -1,0 +1,216 @@
+
+.admin-dashboard {
+    min-height: 100vh;
+    background: #f5f6fc;
+    font-family: Arial, sans-serif;
+}
+
+.admin-header {
+    background: #332477;
+    color: white;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-header h1 {
+    margin-bottom: 7px;
+}
+
+.admin-header button,
+.admin-refresh-btn {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    background: #7562df;
+    color: white;
+    cursor: pointer;
+}
+
+.admin-content {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.admin-welcome,
+.admin-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px #0000000d;
+}
+
+.admin-welcome h2 {
+    color: #332477;
+    margin-bottom: 10px;
+}
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.admin-stat-card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.admin-stat-card h3 {
+    color: #6655d9;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.admin-section h2 {
+    color: #332477;
+    margin-bottom: 20px;
+}
+
+.admin-table-wrapper {
+    overflow-x: auto;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 13px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+.admin-table th {
+    background: #f0edff;
+    color: #332477;
+}
+
+.admin-task-list {
+    display: grid;
+    gap: 15px;
+}
+
+.admin-task-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    background: #fafaff;
+    border: 1px solid #eee;
+    border-radius: 9px;
+}
+
+.admin-task-card h3 {
+    color: #5140c4;
+    margin-bottom: 10px;
+}
+
+.admin-task-card p {
+    margin: 6px 0;
+    overflow-wrap: anywhere;
+}
+
+.admin-delete-btn {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 7px;
+    background: #dc3545;
+    color: white;
+    cursor: pointer;
+}
+
+.admin-refresh-btn {
+    margin-bottom: 30px;
+}
+
+.admin-message {
+    color: #5140c4;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 650px) {
+    .admin-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-task-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+.product-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.product-form label {
+    font-weight: bold;
+    color: #332477;
+}
+
+.product-form input,
+.product-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font: inherit;
+}
+
+.product-form textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.product-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    background: #6655d9;
+    color: white;
+    cursor: pointer;
+}
+
+.admin-product-list {
+    display: grid;
+    gap: 15px;
+}
+
+.admin-product-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    background: #fafaff;
+    border: 1px solid #eee;
+    border-radius: 9px;
+}
+
+.admin-product-card h3 {
+    color: #5140c4;
+    margin-bottom: 8px;
+}
+
+.admin-product-card p {
+    margin: 6px 0;
+}
+
+@media (max-width: 650px) {
+    .admin-product-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
