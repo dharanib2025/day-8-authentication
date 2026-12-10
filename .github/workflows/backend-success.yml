@@ -1,0 +1,26 @@
+
+name: Backend GitHub Actions
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Print success message
+        run: echo "Hello from GitHub Actions! Backend workflow is successful."
+
+      - name: Display backend directory
+        run: pwd
+        working-directory: ./backend
+
+      - name: Display backend files
+        run: ls -la
+        working-directory: ./backend
